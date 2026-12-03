@@ -1,0 +1,13 @@
+# Compiled binaries and build artifacts
+*.exe
+*.dll
+*.pdb
+*.obj
+*.bak
+*.log
+*.bin
+settings.ini
+profiles/
+.vs/
+bin/
+obj/
